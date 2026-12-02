@@ -1,5 +1,5 @@
 #ifndef LIST_H
-#define Listh_H
+#define LIST_H
 
 template <typename T>
 class List {
@@ -10,7 +10,7 @@ class List {
 
 	virtual void prepend(T e) = 0;
 
-	virtual T remove (int pos) = 0;
+	virtual T remove(int pos) = 0;
 
 	virtual T get(int pos) = 0;
 
