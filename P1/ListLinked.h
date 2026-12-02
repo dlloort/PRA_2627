@@ -27,7 +27,7 @@ public:
 
     T operator[](int pos);
 
-    friend std::ostream& operator<<(std::ostream& out, ListLinked<T>& list) {
+    friend std::ostream& operator<<(std::ostream& out, const ListLinked<T>& list) {
         out << "List => [";
         Node<T>* aux = list.first;
         while (aux != nullptr) {
